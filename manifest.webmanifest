@@ -1,0 +1,15 @@
+{
+  "name": "Dilini’s Gym Plan",
+  "short_name": "Dilini Gym",
+  "description": "5-day training plan with set tracking, rest timer and weight and waist charts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#cf1f6b",
+  "theme_color": "#cf1f6b",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
